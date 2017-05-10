@@ -6,4 +6,5 @@ Welcome to the GudongRecommendation wiki!
 再次，我们对重要的各个子系统进行了整体架构、表示层、控制层、数据层、组件层、部署层方面的设计。
 当然，良好的界面设计、优秀的调度算法、细致的异常处理是必不可少的。
 最后，我们编写了用户手册，来说明配餐平台的操作流程，并设计了一份形象的海报向用户展示app。
+
 ![步骤1](http://imgs.haoservice.com/CaiPu/pic/step/m/c1/a7/829377.jpg)
